@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jess Phillips Mockup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE modern founder site, cinematic but humble; invite rather than sell
+   IDEA an adventure-film title sequence: full-bleed Machu Picchu photo, a ticker, a dated timeline of the road so far
+   PICTURE Jess on the Huayna Picchu trail, full screen, headline over the sky
+   COLOUR photo hero, Warm Ivory #F4EFE5 sections, Verde Gea #626650 ticker and CTA band, deep green #2b2d22 footer, Champagne Gold #B49A68 accents
+   TYPE Geist (tight, heavy headlines) + one Instrument Serif italic word in the closing call
+   LAYOUT laptop: full-screen photo, text bottom-left, three facts bottom-right; phone: portrait photo with text over the lower half */
+:root{color-scheme:light;--ivory:#F4EFE5;--ivory2:#EAE3D4;--ink:#1d1f17;--soft:#5c5e52;--green:#626650;--deep:#2b2d22;--gold:#B49A68;--gold-ink:#86703f;--line:#d9d0bf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:17px/1.6 Geist,system-ui,sans-serif;margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:700;letter-spacing:-.04em;line-height:.98;margin:0}
+h1{font-size:clamp(52px,8.4vw,132px);letter-spacing:-.05em}
+h2{font-size:clamp(40px,5.6vw,84px)}
+h3{font-size:24px;letter-spacing:-.025em;line-height:1.1}
+p{margin:0 0 1em;max-width:60ch}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.g{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(72px,10vw,150px)}
+.wrap{max-width:1360px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink)}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ivory{background:var(--ivory);color:var(--ink)}
+.btn.ivory:hover{background:#fff}
+.btn.glass{border:1.5px solid rgba(244,239,229,.6);color:var(--ivory)}
+.btn.glass:hover{background:rgba(244,239,229,.15)}
+.btn.green{background:var(--green);color:var(--ivory)}
+.btn.green:hover{background:#525643}
+/* nav over hero */
+nav{position:absolute;inset:0 0 auto 0;z-index:5;padding-top:env(safe-area-inset-top,0px);color:var(--ivory)}
+nav .wrap{display:flex;align-items:center;gap:30px;padding-block:22px}
+nav .name{font-weight:800;font-size:20px;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:28px;font-size:15px;font-weight:500}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+/* hero */
+.hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:flex-end;color:var(--ivory);background:#3a3d2e;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,15,.55) 0%,rgba(20,22,15,0) 28%,rgba(20,22,15,.15) 50%,rgba(20,22,15,.82) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px 64px;align-items:end;padding-bottom:clamp(36px,6vw,72px)}
+.hero .eyebrow{color:#e4d3ad}
+.hero h1{margin:18px 0 22px;text-wrap:balance}
+.hero p{font-size:clamp(18px,1.6vw,21px);color:#ece6d8;max-width:46ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid rgba(244,239,229,.35);padding-top:20px}
+.facts b{display:block;font-size:clamp(30px,3vw,44px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.facts span{font-size:14px;color:#ddd6c6;line-height:1.35;display:block;margin-top:6px}
+.where{position:absolute;right:max(5vw,16px);top:calc(env(safe-area-inset-top,0px) + 96px);z-index:1;font-size:12px;letter-spacing:.08em;color:#e4dccb;text-align:right}
+/* ticker */
+.ticker{background:var(--green);color:var(--ivory);overflow:hidden;padding-block:18px;white-space:nowrap}
+.track{display:inline-flex;gap:0;animation:roll 38s linear infinite}
+.track span{font-size:clamp(18px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;padding-right:36px}
+.track span::after{content:"✦";color:var(--gold);font-size:.7em;margin-left:36px;vertical-align:.15em}
+@keyframes roll{to{transform:translateX(-50%)}}
+/* road */
+.road{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,6vw,110px);align-items:start}
+.road .ph{position:sticky;top:40px;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.road .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.road h2{margin:16px 0 22px}
+.road .intro{color:var(--soft);font-size:18px}
+.tl{list-style:none;margin:36px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl .yr{font-size:28px;font-weight:700;letter-spacing:-.04em;color:var(--gold-ink);line-height:1.1;white-space:nowrap}
+.tl b{display:block;font-weight:600;font-size:18px;letter-spacing:-.015em}
+.tl span{color:var(--soft);font-size:16px}
+.tl a{text-decoration-color:var(--gold);text-underline-offset:3px}
+/* story */
+.story{background:var(--ivory2)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(40px,6vw,110px)}
+.story h2{margin-top:16px}
+.story .txt p{font-size:19px;line-height:1.65}
+.story .txt p:first-child::first-letter{font-size:3.2em;float:left;line-height:.85;font-weight:700;margin:6px 10px 0 0;color:var(--green)}
+.pull{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.2;margin-top:36px;padding-left:24px;border-left:3px solid var(--gold);max-width:24ch}
+/* ventures */
+.vhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,60px)}
+.vhead p{color:var(--soft);margin:0;max-width:40ch}
+.vhead h2{margin-top:16px}
+.ventures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.v{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;color:var(--ivory);text-decoration:none;display:flex;align-items:flex-end;background:var(--deep)}
+.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.v::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,15,0) 35%,rgba(20,22,15,.88) 100%)}
+.v:hover img{transform:scale(1.04)}
+.v div{position:relative;z-index:1;padding:22px}
+.v p{font-size:15px;color:#e2dccd;margin:8px 0 12px;line-height:1.45}
+.v .go{font-weight:600;font-size:14px;color:#e4d3ad}
+.v.plain{background:var(--green)}
+.v.plain::after{display:none}
+.v.plain .mark{position:absolute;top:22px;left:22px;font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:1;color:rgba(244,239,229,.18);z-index:1}
+/* proof */
+.proof{border-block:1px solid var(--line);overflow:hidden;padding-block:26px;white-space:nowrap}
+.proof .lbl{display:block;text-align:center;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:14px}
+.proof .track{animation-duration:46s}
+.proof .track a{font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.03em;color:#7a7b6d;text-decoration:none;padding-right:64px}
+.proof .track a:hover{color:var(--ink)}
+/* homes */
+.homes{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:clamp(36px,5vw,60px)}
+.home{position:relative;margin:0;border-radius:22px;overflow:hidden;min-height:440px;color:var(--ivory)}
+.home img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.home::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,15,0) 55%,rgba(20,22,15,.75) 100%)}
+.home figcaption{position:absolute;left:22px;right:22px;bottom:20px;z-index:1}
+.home b{display:block;font-size:24px;letter-spacing:-.03em}
+.home small{font-size:15px;color:#e6e0d1}
+/* cta */
+.cta{background:var(--green);color:var(--ivory);text-align:left}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px 80px;align-items:end}
+.cta h2{font-size:clamp(46px,7vw,112px)}
+.cta h2 em{color:#e4d3ad}
+.cta .eyebrow{color:#e4d3ad}
+.cta p{color:#e6e1d4;font-size:18px}
+.ways{display:grid;margin-top:8px}
+.way{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-top:1px solid rgba(244,239,229,.3);text-decoration:none}
+.way:last-child{border-bottom:1px solid rgba(244,239,229,.3)}
+.way b{display:block;font-size:20px;letter-spacing:-.02em}
+.way small{color:#d8d2c2;font-size:15px;overflow-wrap:anywhere}
+.way i{font-style:normal;flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(244,239,229,.5);transition:background .2s,color .2s}
+.way:hover i{background:var(--ivory);color:var(--ink)}
+/* family */
+.fam .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.fam .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.fam .ph img{width:100%;height:100%;object-fit:cover}
+.fam h2{font-size:clamp(36px,4.4vw,64px);margin:16px 0 22px}
+.fam p{color:var(--soft);font-size:18px}
+footer{background:var(--deep);color:#cfc9b8;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px;padding-block:64px 28px}
+footer .big{font-size:32px;font-weight:800;letter-spacing:-.04em;color:var(--ivory)}
+footer h4{margin:0 0 12px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none;color:var(--ivory)}
+footer a:hover{text-decoration:underline}
+footer .base{grid-column:1/-1;border-top:1px solid #45473a;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px}
+.float{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9;box-shadow:0 6px 20px rgba(20,22,15,.25);opacity:0;pointer-events:none;transition:opacity .3s}
+.float.on{opacity:1;pointer-events:auto}
+@media(max-width:1000px){.ventures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){nav .links{display:none}.hero .wrap,.road,.story .wrap,.cta .wrap,.fam .wrap,.homes{grid-template-columns:minmax(0,1fr)}.road .ph{position:static;aspect-ratio:16/11}.where{display:none}footer .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}footer .brand{grid-column:1/-1}}
+@media(max-width:600px){.hero>img{object-position:50% 50%}.hero::after{background:linear-gradient(180deg,rgba(20,22,15,.5) 0%,rgba(20,22,15,.2) 18%,rgba(20,22,15,.55) 40%,rgba(20,22,15,.88) 100%)}.facts b{font-size:28px}.ventures{grid-template-columns:minmax(0,1fr)}.v{aspect-ratio:4/3}.home{min-height:300px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}nav .btn{padding:0 16px}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="g">
+  <div class="wrap">
+    <a class="name" href="#top">Jess Phillips</a>
+    <div class="links"><a href="#road">The road</a><a href="#story">Story</a><a href="#ventures">Ventures</a><a href="#homes">Homes</a></div>
+    <a class="btn ivory" href="#talk">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero g" id="top">
+  <img src="img/peru-xl.jpg" alt="Jess with a backpack on the trail above Machu Picchu, clouds over the mountains">
+  <span class="where">HUAYNA PICCHU, PERU<br>13.16°S · 72.55°W</span>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Entrepreneur · Investor · Builder</span>
+      <h1>Success that feels like freedom.</h1>
+      <p>I'm Jess. I've built and sold companies, nearly lost it all, and rebuilt on better terms. Now I invest, build homes with my family, and help founders find their way through the hard parts.</p>
+      <div class="ctas">
+        <a class="btn ivory" href="#talk">Let's talk</a>
+        <a class="btn glass" href="#story">Read my story</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div><b>260</b><span>people at my first company</span></div>
+      <div><b>4×</b><span>Inc. 5000 list</span></div>
+      <div><b>15+</b><span>years building businesses</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="t1"><span>Solar</span><span>Finance</span><span>Construction</span><span>Real estate</span><span>Custom homes</span><span>Advising founders</span><span>Utah</span><span>Costa Rica</span><span>Grampa Jess</span></div></div>
+
+<section class="band g" id="road">
+  <div class="wrap road">
+    <div class="ph"><img src="img/service.jpg" alt="Jess pushing a wheelbarrow of gravel on a humanitarian build in Peru"></div>
+    <div>
+      <span class="eyebrow">The road so far</span>
+      <h2>It started with a phone call nobody answered.</h2>
+      <p class="intro">My dad wanted solar for his house. He called four companies and couldn't get one to show up for a quote. I figured I could answer the phone and show up, so I started one.</p>
+      <ol class="tl">
+        <li><div class="yr">2009</div><div><b>Co-founded Auric Energy</b><span>Grew to 260 people across four states.</span></div></li>
+        <li><div class="yr">2013</div><div><b>Co-founded Enium</b><span>A solar finance company for homeowners.</span></div></li>
+        <li><div class="yr">2016</div><div><b>Utah Business 40 Under 40</b><span><a href="https://www.utahbusiness.com/forty-40-utahs-rising-stars/">Rising Star</a>, then <a href="https://www.utahbusiness.com/ey-entrepreneur-year-2017-utah-region/">EY Entrepreneur of the Year finalist</a> in 2017.</span></div></li>
+        <li><div class="yr">2019</div><div><b>Energy Project of the Year</b><span><a href="https://www.utilitydive.com/news/project-soleil-sonnen-pacificorp-rmp-batteries-solar-dive-awards/566230/">Project Soleil</a>, built by Auric Energy.</span></div></li>
+        <li><div class="yr">2021</div><div><b>Quativa and a reset</b><span>Joined as Chief Sales Officer through its <a href="https://www.businesswire.com/news/home/20211117006024/en/Quativa-Secures-%247-Million-Series-A-Financing-Round-Led-by-Blueprint-Equity">Series A</a>. Same year, a humanitarian trip to Cusco.</span></div></li>
+        <li><div class="yr">2023</div><div><b>Sold Temporary Power Services</b><span>Bought it in 2015, grew it, sold it.</span></div></li>
+        <li><div class="yr">2024</div><div><b>Freedom Fund and homes</b><span>Real estate investing with Justin Smith, and our first custom builds.</span></div></li>
+        <li><div class="yr">2025</div><div><b>Freedom Reserves</b><span>Founded our cash-management fund. Since then, a new grandson too.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="story band g" id="story">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">The story</span>
+      <h2>I almost lost it all. Almost.</h2>
+      <p class="pull">“Success should create freedom and fulfillment, not come at their expense.”</p>
+    </div>
+    <div class="txt">
+      <p>From the outside it looked like I had everything going my way: money, a dream home, family, fast-growing companies. Trying to manage all of it eventually caught up with me. I nearly lost it all, and I nearly lost myself.</p>
+      <p>So I regrouped. I sought out the best mentors, therapists, coaches and books I could find, and spent real time with them over several years.</p>
+      <p>That changed how I build. I care as much about how a company feels to run as about what it earns. It's the main thing I bring to the founders I work with: not a playbook, just someone who has been there and will be honest with you.</p>
+      <a class="btn green" href="#talk" style="margin-top:12px">Talk something through with me</a>
+    </div>
+  </div>
+</section>
+
+<section class="band g" id="ventures">
+  <div class="wrap">
+    <div class="vhead">
+      <div><span class="eyebrow">Ventures</span><h2>What I'm working on</h2></div>
+      <p>A few things take most of my time. Pick whichever one brought you here.</p>
+    </div>
+    <div class="ventures">
+      <a class="v" href="#talk"><img src="img/talk.jpg" alt="Jess talking with a founder"><div><h3>Advising</h3><p>One-on-one help with scaling, raising capital, sales and exits.</p><span class="go">Book a call →</span></div></a>
+      <a class="v plain" href="mailto:jess@getfreedomflowing.com?subject=Freedom%20Reserves"><span class="mark">FR</span><div><h3>Freedom Reserves</h3><p>Cash management for business owners and families. I'm founder and CEO.</p><span class="go">Ask me about it →</span></div></a>
+      <a class="v" href="mailto:jess@getfreedomflowing.com?subject=Freedom%20Fund"><img src="img/team.jpg" alt="Jess with business partners at an event"><div><h3>Freedom Fund</h3><p>Funding residential renovation projects, alongside Justin Smith.</p><span class="go">Request investor info →</span></div></a>
+      <a class="v" href="#homes"><img src="img/home2.jpg" alt="Modern stone and glass home"><div><h3>Homes</h3><p>Custom homes in Utah and Costa Rica, designed with Sharli and Camille.</p><span class="go">See the builds →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<div class="proof" id="proof"><span class="lbl">Recognized by and spoken at</span><div class="track" id="t2"><a href="https://www.utahbusiness.com/forty-40-utahs-rising-stars/">Utah Business</a><a href="https://www.utahbusiness.com/ey-entrepreneur-year-2017-utah-region/">EY Entrepreneur of the Year</a><a href="https://www.inc.com/profile/auric-solar">Inc. 5000</a><a href="https://www.utilitydive.com/news/project-soleil-sonnen-pacificorp-rmp-batteries-solar-dive-awards/566230/">Utility Dive</a><a href="https://www.businesswire.com/news/home/20211117006024/en/Quativa-Secures-%247-Million-Series-A-Financing-Round-Led-by-Blueprint-Equity">Business Wire</a><a>RE+</a><a>Roofcon</a><a>Solarcon</a></div></div>
+
+<section class="band g" id="homes">
+  <div class="wrap">
+    <div class="vhead">
+      <div><span class="eyebrow">Personal projects</span><h2>Homes we're building</h2></div>
+      <p>I've always wanted to build homes. Sharli and her mom, Camille, lead the design. I focus on floor plans and construction.</p>
+    </div>
+    <div class="homes">
+      <figure class="home"><img src="img/costa.jpg" alt="Hillside home with an infinity pool in Ojochal, Costa Rica"><figcaption><b>Ojochal, Costa Rica</b><small>4 bedrooms · 1.85 acres · ocean, valley and mountain views</small></figcaption></figure>
+      <figure class="home"><img src="img/farmington.jpg" alt="Rendering of a large white home in Farmington, Utah"><figcaption><b>Farmington, Utah</b><small>8 bedrooms · 2 acres · the town I grew up in</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="fam band g" style="padding-top:0">
+  <div class="wrap">
+    <div class="ph"><img src="img/sharli.jpg" alt="Jess and Sharli smiling together outdoors"></div>
+    <div>
+      <span class="eyebrow">Off the clock</span>
+      <h2>Grampa Jess is a thing.</h2>
+      <p>I split my time between Farmington, Utah, where I grew up, and Queen Creek, Arizona, with my fiancée Sharli. Between us we have four girls, my son, and a brand new grandson.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta band g" id="talk">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Say hi</span>
+      <h2 style="margin-top:16px">Building something? Let's talk about <em>yours.</em></h2>
+    </div>
+    <div>
+      <p>No pitch, no pressure. Tell me what you're working on and I'll tell you honestly whether I can help. I usually reply within a day.</p>
+      <div class="ways">
+        <a class="way" href="https://app.onecal.io/b/jess-phillips/success-coaching-for-the-resilient-leader"><span><b>Book a 20-minute call</b><small>Pick any open time</small></span><i>→</i></a>
+        <a class="way" href="mailto:jess@getfreedomflowing.com"><span><b>Email</b><small>jess@getfreedomflowing.com</small></span><i>→</i></a>
+        <a class="way" href="sms:+18015037990"><span><b>Text or call</b><small>801-503-7990</small></span><i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="g">
+  <div class="wrap">
+    <div class="brand"><div class="big">Jess Phillips</div><p style="margin-top:10px">Freedom Flow · Farmington, UT and Queen Creek, AZ</p></div>
+    <div><h4>Navigate</h4><ul><li><a href="#road">The road</a></li><li><a href="#story">Story</a></li><li><a href="#ventures">Ventures</a></li><li><a href="#homes">Homes</a></li></ul></div>
+    <div><h4>Ventures</h4><ul><li><a href="#talk">Advising</a></li><li><a href="#ventures">Freedom Reserves</a></li><li><a href="#ventures">Freedom Fund</a></li><li><a href="#homes">Homes</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="https://www.linkedin.com/in/jess-phillips123/">LinkedIn</a></li><li><a href="https://www.instagram.com/realjessphillips">Instagram</a></li><li><a href="https://www.facebook.com/share/1Ap9zn15qN/">Facebook</a></li></ul></div>
+    <div class="base"><span>© 2026 Jess Phillips</span><span>Mockup for review. Dates and details come from Jess's current pages and need his confirmation; the reply-time line is suggested copy.</span></div>
+  </div>
+</footer>
+
+<a class="btn green float" id="float" href="#talk">Let's talk →</a>
+
+<script>
+{
+  for (const id of ['t1','t2']) { const t = document.getElementById(id); t.innerHTML += t.innerHTML; }
+  const f = document.getElementById('float');
+  const talk = document.getElementById('talk');
+  const upd = () => { const r = talk.getBoundingClientRect(); f.classList.toggle('on', window.scrollY > innerHeight * 0.8 && (r.top > innerHeight || r.bottom < 0)); };
+  addEventListener('scroll', upd, {passive:true}); upd();
+}
+</script>
+</body>
+</html>
