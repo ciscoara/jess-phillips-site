@@ -96,6 +96,11 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .pull{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.2;margin:36px 0;padding-left:24px;border-left:3px solid var(--gold);max-width:24ch}
 .clip{position:relative;margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;width:100%;max-width:520px;justify-self:end;background:var(--deep)}
 .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .give{display:block;margin-top:clamp(56px,7vw,96px)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block}
+.strip figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
 .clip figcaption{position:absolute;left:16px;bottom:14px;z-index:1;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#f4efe5;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 /* ventures */
 .vhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,60px)}
@@ -167,7 +172,7 @@ footer .base{grid-column:1/-1;border-top:1px solid #45473a;padding-top:22px;disp
 .float{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9;box-shadow:0 6px 20px rgba(20,22,15,.25);opacity:0;pointer-events:none;transition:opacity .3s}
 .float.on{opacity:1;pointer-events:auto}
 @media(max-width:800px){.ventures{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:900px){nav .links{display:none}.hero .wrap,.road,.story .wrap,.cta .wrap,.fam .wrap{grid-template-columns:minmax(0,1fr)}.clip{justify-self:center}.road .ph{position:static;aspect-ratio:16/11}.where{display:none}footer .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}footer .brand{grid-column:1/-1}}
+@media(max-width:900px){nav .links{display:none}.hero .wrap,.road,.story .wrap,.cta .wrap,.fam .wrap{grid-template-columns:minmax(0,1fr)}.clip{justify-self:center}.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip figure:last-child{display:none}.road .ph{position:static;aspect-ratio:16/11}.where{display:none}footer .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}footer .brand{grid-column:1/-1}}
 @media(max-width:600px){.hero>img{object-position:50% 50%}.hero::after{background:linear-gradient(180deg,rgba(20,22,15,.5) 0%,rgba(20,22,15,.2) 18%,rgba(20,22,15,.55) 40%,rgba(20,22,15,.88) 100%)}.facts{gap:12px}.facts span{font-size:12px}.ventures{grid-template-columns:minmax(0,1fr)}.v{min-height:340px}nav .btn{padding:0 16px}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 /* pointer */
 .dot,.ring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .3s}
@@ -259,6 +264,14 @@ body.ptr .dot,body.ptr .ring{opacity:1}
     </div>
     <figure class="clip"><video src="video/humanitarian.mp4" poster="video/humanitarian-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><figcaption>Humanitarian work · Cusco, Peru</figcaption></figure>
   </div>
+  <div class="wrap give">
+    <span class="eyebrow">Giving back</span>
+    <div class="strip">
+      <figure><img src="img/cusco-school.jpg" alt="Jess with a crowd of schoolchildren at an event in Cusco" loading="lazy"><figcaption>A school event for local kids</figcaption></figure>
+      <figure><img src="img/cusco-market.jpg" alt="Jess with a local mother and daughter at a market in the Sacred Valley" loading="lazy"><figcaption>With families in the Sacred Valley</figcaption></figure>
+      <figure><img src="img/cusco-build.jpg" alt="Jess repairing a roof beam on a humanitarian build" loading="lazy"><figcaption>Rebuilding homes by hand</figcaption></figure>
+    </div>
+  </div>
 </section>
 
 <section class="band g" id="ventures">
@@ -293,7 +306,7 @@ body.ptr .dot,body.ptr .ring{opacity:1}
 
 <section class="fam band g" id="fam">
   <div class="wrap">
-    <div class="pics"><div class="ph car"><img src="img/car.jpg" alt="Jess sitting against a gold sports car on a rooftop at sunset"></div><div class="ph"><img src="img/sharli.jpg" alt="Jess and Sharli smiling together outdoors"></div></div>
+    <div class="pics"><div class="ph car"><img src="img/car.jpg" alt="Jess sitting against a gold sports car on a rooftop at sunset"></div><div class="ph"><img src="img/jess-sharli-night.jpg" alt="Jess and Sharli dressed up for a night out" style="object-position:50% 70%"></div></div>
     <div>
       <span class="eyebrow">Off the clock</span>
       <h2>Grampa Jess is a thing.</h2>
